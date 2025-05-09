@@ -2,17 +2,17 @@
 
 | Vraag | Punten |
 |--------|--------|
-| Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten | 2 | 
+| Ik begrijp het verschil tussen [client-side JavaScript](https://github.com/julesbruins/user-experience-enhanced-website/blob/d59d5baede92315cff8942e2d633fddec27e7dd8/public/scripteen.js#L29-L73) en server-side JavaScript en wanneer ik welke het handigst in kan zetten | 2 | 
 | Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen | 1 | 
-| Ik kan GET en POST routes aanmaken en request parameters gebruiken | 2 | 
-| Ik kan server-side JSON data fetchen uit een REST API | 2 | 
-| Ik kan data uit een REST API filteren of sorteren | 2 | 
-| Ik snap wat het async keyword doet in JavaScript code | 2 | 
+| Ik kan [GET en POST routes](https://github.com/julesbruins/user-experience-enhanced-website/blob/d59d5baede92315cff8942e2d633fddec27e7dd8/server.js#L58-L87) aanmaken en request parameters gebruiken | 2 | 
+| Ik kan [server-side JSON data fetchen](https://github.com/julesbruins/user-experience-enhanced-website/blob/d59d5baede92315cff8942e2d633fddec27e7dd8/server.js#L38-L40) uit een REST API | 2 | 
+| Ik kan data uit een REST API [filteren of sorteren](https://github.com/julesbruins/user-experience-enhanced-website/blob/d59d5baede92315cff8942e2d633fddec27e7dd8/server.js#L43) | 2 | 
+| Ik snap wat het [async keyword](https://github.com/julesbruins/user-experience-enhanced-website/blob/d59d5baede92315cff8942e2d633fddec27e7dd8/server.js#L28) doet in JavaScript code | 2 | 
 | Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON | 0 | 
-| Ik kan met een client-side fetch een werkend formulier verrijken | 2 | 
+| Ik kan met een client-side fetch een [werkend formulier](https://github.com/julesbruins/user-experience-enhanced-website/blob/d59d5baede92315cff8942e2d633fddec27e7dd8/views/community-drops.liquid#L37-L48) verrijken | 2 | 
 | Ik kan multi-page en single-page view transitions inzetten en aanpassen | 0 | 
-| Ik kan verschillende manieren van responsive images uitleggen en toepassen | 2 | 
-| Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen | 2 | 
+| Ik kan verschillende manieren van [responsive images](https://github.com/julesbruins/user-experience-enhanced-website/blob/d59d5baede92315cff8942e2d633fddec27e7dd8/views/task.liquid#L44-L48) uitleggen en toepassen | 2 | 
+| Ik weet hoe ik de resultaten van een [performance audit](https://github.com/julesbruins/performance-audit/wiki/performance-audit) moet interpreteren en hoe ik performance problemen kan oplossen | 2 | 
 | Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement | 2 | 
 | Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers | 1 | 
 | Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten | 1 | 
